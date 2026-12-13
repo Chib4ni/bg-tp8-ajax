@@ -1,0 +1,157 @@
+/* =========================================================
+   style.css : feuille de style de la SPA Gestion Persons
+   ========================================================= */
+
+/* Style général de la page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Conteneur principal */
+#container {
+    width: 800px;
+    margin: 0 auto;
+    border: 1px solid #e5e5e5;
+    padding: 10px;
+}
+
+/* Un élément caché (attribut hidden) ne doit jamais être affiché */
+[hidden] {
+    display: none !important;
+}
+
+/* Zone des formulaires (ajout et édition) */
+#form_container,
+#form_edit_container {
+    padding: 8px 0;
+}
+
+/* Groupe label + champ, affichés sur une même ligne */
+.form_group {
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.form_label {
+    font-weight: bold;
+}
+
+.form_field {
+    width: 120px;
+    padding: 4px;
+    border: 1px solid #aaaaaa;
+}
+
+/* Bouton Ajouter / Edit (vert) */
+.btn-add {
+    background-color: #00b300;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Bouton Actualiser / Annuler (noir) */
+.btn-actualiser{
+    background-color:black;
+    height:32px;
+    cursor:pointer;
+    border:0px;
+    color:white;
+    font-weight: bold;
+}
+
+/* Tableau des personnes */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+}
+
+/* En-tête du tableau (bleu) */
+th {
+    background-color: #0e86c8;
+    color: #ffffff;
+    padding: 8px;
+    border: 1px solid #ffffff;
+}
+
+/* Cellules du tableau */
+td {
+    padding: 6px 8px;
+    border: none;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Colonnes numériques (N°, Points) */
+.col_number {
+    text-align: center;
+    width: 10%;
+}
+
+/* Colonnes texte (Nom, Prénom) */
+.col_text {
+    text-align: left;
+    width: 35%;
+}
+
+/* Colonne Select (case à cocher) */
+.col_chkbox{
+    text-align:center;
+    width:5%;
+}
+
+/* Colonne Edit */
+.col_edit{
+    text-align:center;
+    width:10%;
+}
+
+/* Bouton Edit de chaque ligne (gris clair) */
+.col_edit button {
+    background-color: #eeeeee;
+    color: #999999;
+    border: 1px solid #dddddd;
+    cursor: pointer;
+}
+
+/* Résumé : nombre de lignes et total des points */
+#summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 0 8px;
+}
+
+/* Zone des boutons Supprimer / Console Tableau (à droite) */
+#container_btn {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 6px;
+    padding: 12px 0;
+}
+
+/* Bouton Supprimer (rouge) */
+.btn-del {
+    background-color: red;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Bouton Console Tableau (doré) */
+.btn-console {
+    background-color: #b8860b;
+    height: 32px;
+    cursor: pointer;
+    border: 0px;
+    color: white;
+    font-weight: bold;
+}
